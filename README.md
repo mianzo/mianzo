@@ -1,0 +1,9 @@
+<div align="center">
+<img src="./assets/page-top.svg" alt="mianzo — Hello, I&#x27;m mianzo. About me: I started with web development and OSINT. These days I&#x27;m deep into the low-level side: Windows internals, offensive Windows and malware development, along with red team work like pentesting and Active Directory. I also do some hardware hacking on the side. Tech stack. Development: C++, Rust, JavaScript, Node.js, Python; Virtualization: Docker, VMware, VirtualBox; Focus: Windows internals, Malware dev, Red teaming, Pentest &amp; AD, Hardware hacking, OSINT; Training: Hack The Box, TryHackMe" width="100%" align="top">
+<a href="https://github.com/mianzo/simple-pe-check"><img src="./assets/card-simple-pe-check.svg" alt="simple-pe-check: Minimal PE inspector: checks the headers and reports the target architecture." width="50%" align="top"></a><a href="https://mianzo.it"><img src="./assets/card-mianzo-it.svg" alt="mianzo.it: My personal site, built as a lo-fi “mianzo os” desktop you can explore." width="50%" align="top"></a>
+<img src="./assets/page-elsewhere.svg" alt="Elsewhere" width="100%" align="top">
+<a href="https://mianzo.it"><img src="./assets/link-0.svg" alt="mianzo.it" width="36.501%" align="top"></a><a href="https://maldevacademy.com"><img src="./assets/link-1.svg" alt="Maldev Academy" width="28.912%" align="top"></a><a href="https://espilon.net"><img src="./assets/link-2.svg" alt="Espilon" width="34.587%" align="top"></a>
+<img src="./assets/footer.svg" alt="" width="100%" align="top">
+<br><br>
+<img src="./assets/flourish-l.svg" alt="" height="20"> <img src="https://api.visitorbadge.io/api/visitors?user=mianzo&repo=mianzo&label=VISITORS&labelColor=%230b0a0a&countColor=%23d63a6b&style=flat-square" alt="Visitors" height="20"> <img src="./assets/flourish-r.svg" alt="" height="20">
+</div>
